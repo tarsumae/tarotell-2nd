@@ -1,0 +1,14 @@
+{
+    "name": "tarotell-2nd",
+    "version": "1.0.0",
+    "description": "Tarotell Web Application",
+    "main": "api/chat.js",
+    "scripts": {
+        "start": "echo 'No start script needed for Vercel'"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5"
+    }
+}
