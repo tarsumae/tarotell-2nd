@@ -1,0 +1,303 @@
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 60px;
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: linear-gradient(to bottom, #fff8db 0%, #d4af37 40%, #a07e1a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5), 0px 1px 0px #4a3b00;
+    filter: drop-shadow(0 0 50px rgba(212, 175, 55, 0.5));
+    margin: 0;
+    padding: 10px;
+}
+
+h1+p {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(to bottom, #ffffff 0%, #ffd700 50%, #cca000 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(2px 2px 2px rgba(0, 0, 0, 0.9));
+    margin-top: 5px;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(to bottom, #fff8db 0%, #d4af37 40%, #a07e1a 100%);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('./images/tarotell_background.png');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.tarot-cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    padding: 10px;
+    background-color: #ffffff10;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tarot-cards img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.selected {
+    opacity: 0.6;
+}
+
+.selected-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.instruction {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 23px;
+    font-weight: bold;
+    background: linear-gradient(to bottom, #ffffff 0%, #ffd700 50%, #cca000 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.9));
+    text-align: center;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.card-numbers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.card-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #fff8db 0%, #d4af37 50%, #a07e1a 100%);
+    border: 2px solid #fff8db;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #3e2b08;
+    margin: 0 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    text-shadow: 0px 1px 0px rgba(255, 255, 255, 0.4);
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+}
+
+.button-container button {
+    padding: 10px 20px;
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 10px;
+    background: linear-gradient(to bottom, #fff8db 0%, #d4af37 40%, #a07e1a 100%);
+    color: #3e2b08;
+    border: 1px solid #fff8db;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.button-container button:hover {
+    background: linear-gradient(to bottom, #ffffff 0%, #ffd700 40%, #cca000 100%);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.6);
+    transform: translateY(-2px);
+}
+
+.chat-container {
+    position: relative;
+    max-width: 600px;
+    width: 90%;
+    background-color: #ffffff10;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.chat-box {
+    position: relative;
+    background-color: #4e309694;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    overflow-y: scroll;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    background-size: 50%;
+    background-repeat: repeat;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 0.9;
+}
+
+.chat-message {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #fdda65;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    width: 70%;
+    line-height: 1.5;
+}
+
+.chat-message p {
+    margin: 0;
+    padding: 0;
+}
+
+.chat-input {
+    display: flex;
+    align-items: center;
+    /* aligns items vertically in this case */
+    justify-content: space-between;
+    /* space out the items equally */
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.chat-input button {
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.chat-input button:hover {
+    background-color: #3e8e41;
+}
+
+.assistant {
+    color: blue;
+    background-color: #b2fab4;
+    align-self: flex-end;
+}
+
+.user {
+    color: black;
+    background-color: #faff88;
+    align-self: flex-start;
+}
+
+.chat-message.assistant {
+    align-self: flex-end;
+}
+
+.chat-message.user {
+    align-self: flex-start;
+}
+
+footer p {
+    /* footer 내 p 요소 글자 스타일 */
+    font-size: 15px;
+    color: white;
+
+}
+
+/* Spinner */
+#spinner {
+    display: none;
+    /* Hidden by default */
+    font-size: 50px;
+    /* Change as needed */
+    color: #e28c8c;
+    /* Change as needed */
+    position: absolute;
+    /* Adjust as per your layout */
+    top: 50%;
+    /* Adjust as per your layout */
+    left: 50%;
+    /* Adjust as per your layout */
+}
+
+@media (max-width: 600px) {
+    .tarot-cards {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .chat-container {
+        margin-top: 10px;
+        padding: 10px;
+    }
+}
