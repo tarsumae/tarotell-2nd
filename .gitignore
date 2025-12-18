@@ -1,0 +1,7 @@
+node_modules/
+.env
+firebase-debug.log
+.DS_Store
+dist/
+.cache/
+functions/node_modules/
