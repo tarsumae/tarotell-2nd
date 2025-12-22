@@ -5,3 +5,7 @@ firebase-debug.log
 dist/
 .cache/
 functions/node_modules/
+.vercel
+.env*.local
+
+.env.manual
